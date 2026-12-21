@@ -32,44 +32,120 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://www.takshajewels.com/#website",
+      "url": "https://www.takshajewels.com/",
+      "name": "Taksha Jewels",
+      "alternateName": ["Taksha Rental Jewels", "Taksha Jewellery Rental"],
+      "inLanguage": "en-IN",
+      "publisher": { "@id": "https://www.takshajewels.com/#store" }
+    },
+    {
       "@type": "JewelryStore",
       "@id": "https://www.takshajewels.com/#store",
       "name": "Taksha Jewels",
-      "alternateName": ["Taksha Rental Jewels", "Taksha Jewellery Rental"],
+      "alternateName": ["Taksha Rental Jewels", "Taksha Jewellery Rental", "Taksha Jewels Rental Jewellery"],
       "slogan": "Where Elegance Meets Affordability",
-      "description": "Rental jewellery studio in Trivandrum (Thiruvananthapuram), Kerala: bridal sets, temple necklaces, jhumkas, bangles, maang tikka and kids' jewellery, rented for weddings, engagements, Onam and photoshoots and returned after.",
-      "image": ["https://www.takshajewels.com/images/bridal-collection.webp", "https://www.takshajewels.com/images/brand-lockup.jpg"],
-      "logo": "https://www.takshajewels.com/images/logo-gold.png",
+      "description": "Rental jewellery studio in Trivandrum (Thiruvananthapuram), Kerala: bridal sets, temple necklaces, harams, jhumkas, bangles, maang tikka and kids' jewellery, rented for weddings, engagements, Onam, Vishu and photoshoots and returned after. Try on in store by appointment.",
       "url": "https://www.takshajewels.com/",
+      "image": [
+        "https://www.takshajewels.com/images/bridal-collection.webp",
+        "https://www.takshajewels.com/images/brand-lockup.jpg",
+        "https://www.takshajewels.com/images/hero-clean.jpg"
+      ],
+      "logo": "https://www.takshajewels.com/images/logo-gold.png",
       "telephone": "+919656343494",
       "email": "takshajewels@gmail.com",
       "priceRange": "₹₹",
+      "currenciesAccepted": "INR",
+      "knowsLanguage": ["en", "ml"],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Opp VS Aluminum Center, Kochar Road, Valiyasala",
         "addressLocality": "Thiruvananthapuram",
         "addressRegion": "Kerala",
+        "postalCode": "695036",
         "addressCountry": "IN"
       },
       "hasMap": "https://www.google.com/maps/search/?api=1&query=Taksha+Jewels+Kochar+Road+Valiyasala+Trivandrum",
-      "areaServed": [
-        {"@type": "City", "name": "Thiruvananthapuram", "alternateName": "Trivandrum"},
-        {"@type": "State", "name": "Kerala"}
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "10:00",
+          "closes": "19:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "11:00",
+          "closes": "18:30"
+        }
       ],
-      "sameAs": ["https://www.instagram.com/taksha_rental_jewels/"]
+      "areaServed": [
+        { "@type": "City", "name": "Thiruvananthapuram", "alternateName": "Trivandrum" },
+        { "@type": "State", "name": "Kerala" }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+919656343494",
+        "email": "takshajewels@gmail.com",
+        "availableLanguage": ["English", "Malayalam"],
+        "areaServed": "IN"
+      },
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "name": "Book a bridal try-on",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://wa.me/919656343494?text=Hi%20Taksha%20Jewels%2C%20I%27d%20like%20to%20book%20a%20bridal%20try-on.",
+          "actionPlatform": [
+            "https://schema.org/DesktopWebPlatform",
+            "https://schema.org/MobileWebPlatform"
+          ]
+        }
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Jewellery on rent in Trivandrum",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bridal jewellery set on rent", "description": "Complete bridal looks: necklace, earrings, maang tikka and more, matched as one set, for weddings and engagements." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Temple necklace and haram on rent", "description": "Temple chokers and long layered harams for receptions, sadya and functions." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Earrings and jhumkas on rent", "description": "Studs to chandelier jhumkas, sized to balance the set." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bangles and kada on rent", "description": "Bangle stacks and statement kadas for Onam, Vishu and weddings." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Maang tikka and nath on rent", "description": "Bridal finishing pieces." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Kids' jewellery on rent", "description": "Miniature jewellery sets for children at family functions." } }
+        ]
+      },
+      "sameAs": [
+        "https://www.instagram.com/taksha_rental_jewels/"
+      ]
     },
     {
       "@type": "FAQPage",
       "@id": "https://www.takshajewels.com/#faq",
       "mainEntity": [
-        {"@type": "Question", "name": "Where can I rent bridal jewellery in Trivandrum (Thiruvananthapuram)?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Taksha Jewels is a rental jewellery studio in Trivandrum, on Kochar Road opposite VS Aluminum Center, Valiyasala. You can rent bridal sets, necklaces, jhumkas, bangles, maang tikka and kids' jewellery for weddings, engagements, Onam and photoshoots."}},
-        {"@type": "Question", "name": "Can I try the jewellery on before I book?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Yes. Visit our Trivandrum store by appointment and try pieces on in person, then reserve them for the date you need."}},
-        {"@type": "Question", "name": "How does renting jewellery work at Taksha?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Browse on WhatsApp or in store, try on and book for your date, pick up the set cleaned and ready before your function, and bring it back once the event is over. There is no purchase, storage or resale."}},
-        {"@type": "Question", "name": "How do I check if a set is available for my date?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Message Taksha Jewels on WhatsApp at +91 96563 43494 with your date and occasion. Pieces move in and out with every booking, so availability is confirmed per date."}}
+        {
+          "@type": "Question",
+          "name": "Where can I rent bridal jewellery in Trivandrum (Thiruvananthapuram)?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Taksha Jewels is a rental jewellery studio in Trivandrum, on Kochar Road opposite VS Aluminum Center, Valiyasala. You can rent bridal sets, necklaces, jhumkas, bangles, maang tikka and kids' jewellery for weddings, engagements, Onam and photoshoots." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I try the jewellery on before I book?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Visit our Trivandrum store by appointment and try pieces on in person, then reserve them for the date you need." }
+        },
+        {
+          "@type": "Question",
+          "name": "How does renting jewellery work at Taksha?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Browse on WhatsApp or in store, try on and book for your date, pick up the set cleaned and ready before your function, and bring it back once the event is over. There is no purchase, storage or resale." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check if a set is available for my date?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Message Taksha Jewels on WhatsApp at +91 96563 43494 with your date and occasion. Pieces move in and out with every booking, so availability is confirmed per date." }
+        }
       ]
     }
   ]
